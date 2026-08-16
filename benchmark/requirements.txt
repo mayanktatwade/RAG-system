@@ -1,0 +1,27 @@
+# ── Dataset Download ──────────────────────────────────────────────────────────
+datasets>=2.20,<3                   # HuggingFace datasets library (RAGBench download)
+
+# ── Baseline B — LangChain (Groq adapter only) ────────────────────────────────
+# NOTE: `langchain` and `langchain-community` are already installed in the env
+# from the main system. We do NOT re-pin them here to avoid version conflicts.
+# The runner uses chromadb directly for retrieval + langchain_groq for the LLM.
+langchain-groq>=0.3,<1             # Groq LLM adapter (already installed from first run)
+
+# ── Baseline C — LlamaIndex ───────────────────────────────────────────────────
+llama-index-core>=0.10,<1
+llama-index-llms-groq>=0.1,<1     # Groq LLM adapter for LlamaIndex
+llama-index-embeddings-huggingface>=0.2,<1  # Local HuggingFace embeddings (no OpenAI)
+
+# ── NOTE: the following are shared with the root requirements.txt ─────────────
+# groq, chromadb, sentence-transformers, python-dotenv, pydantic,
+# langchain-text-splitters, rank-bm25, FlagEmbedding, anthropic, openai,
+# typer, rich, tenacity, httpx
+
+
+# ── NOTE: the following are already in the root requirements.txt ───────────────
+# groq, chromadb, sentence-transformers, python-dotenv, pydantic,
+# langchain-text-splitters, rank-bm25, FlagEmbedding, anthropic, openai,
+# typer, rich, tenacity, httpx
+# No need to re-install them. Just run:
+#   pip install -r benchmark/requirements.txt
+# from within the same virtualenv.

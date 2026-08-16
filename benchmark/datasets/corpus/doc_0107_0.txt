@@ -1,0 +1,2 @@
+Title: T Cell–Derived IL-10 Impairs Host Resistance to Mycobacterium tuberculosis Infection
+Passage: Production of IL-10 by human macrophages infected with M. tuberculosis has also been shown to inhibit phagosome maturation, resulting in impaired bacterial clearance .

@@ -1,0 +1,2 @@
+Title: Antibody-Mediated “Universal” Osteoclast Targeting Platform using Calcitonin as a Model Drug
+Passage: With the advent of novel RANKL-scavenging antibodybased antiresorptive strategies , it may further prove efficacious to target the RANK receptor directly with an antibody, in order to successfully antagonize receptor signaling and osteoclast function. However, neither the "scavenging" nor "antagonist" motives of those antiresorptive strategies focus on the targeted delivery of a given drug cargo which would function as a universal osteoclast targeting platform.

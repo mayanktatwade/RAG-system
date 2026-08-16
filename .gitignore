@@ -1,0 +1,76 @@
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+*.env.*
+!.env.example
+*.key
+*.pem
+secrets.toml
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Data & Models ─────────────────────────────────────────────────────────────
+data/
+# Keep the docs/raw directory structure but not the actual documents
+docs/raw/*
+!docs/raw/.gitkeep
+
+# ── HuggingFace cache ─────────────────────────────────────────────────────────
+.cache/
+~/.cache/huggingface/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Phase 3: Eval results ─────────────────────────────────────────────────────
+# Keep scores.csv (history) but ignore per-run JSON and HTML reports
+eval/results/eval_*.json
+eval/results/report.html
+# Uncomment to also ignore scores history (not recommended):
+# eval/results/scores.csv
+
+# ── Benchmark results ─────────────────────────────────────────────────────────
+benchmark/results/*.json
+benchmark/results/*.html
+benchmark/results/raw_outputs/*.json
+
+# ── Personal notes and drafts ─────────────────────────────────────────────────
+TODO.md
+NOTES.md
+*.draft.*
+
+# ── OS-specific ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*~

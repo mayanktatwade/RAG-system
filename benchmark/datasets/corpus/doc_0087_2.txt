@@ -1,0 +1,2 @@
+Title: MERS coronavirus: diagnostics, epidemiology and transmission
+Passage: The 2-3 % prevalence of active MERS-CoV infections is not dissimilar to the hospital-based prevalence of other human CoVs. However, the proportion of deaths among those infected with MERS-CoV is much higher than that known for the HCoVs NL63, HKU1, 229E or OC43 in other countries, and even above that for SARS-CoV; it is not a virus that could reasonably be described as a "storm in a teacup". It is the low transmission rate that has prevented worldwide spread, despite many "opportunities".

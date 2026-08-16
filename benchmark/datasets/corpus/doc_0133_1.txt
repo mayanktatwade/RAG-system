@@ -1,0 +1,2 @@
+Title: Quantifying the value of surveillance data for improving model predictions of lymphatic filariasis elimination
+Passage: Significance was determined using the Benjamini-Hochberg procedure for controlling the false discovery rate in all pairwise statistical tests. + information gained by each data stream are presented in comparison to the information contained in the model-only simulation

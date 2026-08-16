@@ -1,0 +1,2 @@
+Title: Mannose-Specific Lectins from Marine Algae: Diverse Structural Scaffolds Associated to Common Virucidal and Anti-Cancer Properties
+Passage: HFA from Hydropuntia fisheri in complex with a dimannoside , using YASARA. The Ca 2+ ion is colored yellow green. The amino acid sequences of proteins share 27.5% identity and 72.5% similarity, and a RMSD between 176 pruned atom pairs and across all 209 atom pairs were 0.908 Å and 2.576 Å, respectively, using the Needleman-Wursch alignment algorithm and the BLOSUM 62 homology matrix. Molecular cartoon drawn with Chimera.

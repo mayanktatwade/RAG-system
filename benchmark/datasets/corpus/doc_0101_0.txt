@@ -1,0 +1,2 @@
+Title: Host and viral traits predict zoonotic spillover from mammals
+Passage: Analyses were limited to terrestrial mammal species as defined by the IUCN Red List and we ran separate analyses for wild and domestic animals. As domestic animals made up a much smaller data set with a unique set of explanatory variables that differed from the wild species analyses, these models were fit separately. Domestic species results are also discussed separately as they are tangential to the primary findings.

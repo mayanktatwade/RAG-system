@@ -1,0 +1,2 @@
+Title: Application of Molecular Diagnostic Techniques for Viral Testing
+Passage: The beginning of molecular diagnostics was initiated at the end of the eighties with the development of the PCR . Although this method is the most widely used nucleic acid amplification technique, other methodologies have been developed. The biochemical mechanisms of these techniques are based on target, signal or probe amplification.

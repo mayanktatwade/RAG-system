@@ -1,0 +1,2 @@
+Title: The Failure of R (0)
+Passage: In de Camino-Beck et al. , a graph-theoretic method for calculating R 0 is given. Starting from the definition of R 0 = ρ, they derived a series of rules for reducing the digraph associated with Fλ −1 − V to a digraph with zero weight, from which λ = R 0 . The rules are as follows.

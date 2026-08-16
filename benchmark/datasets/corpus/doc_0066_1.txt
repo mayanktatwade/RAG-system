@@ -1,0 +1,2 @@
+Title: Preparation for Possible Sustained Transmission of 2019 Novel Coronavirus
+Passage: Secondly, the R0, the basic reproduction number, is correctly described as the average number of infections each case causes. But it lacks two key ideas: 1) the 0 after the R implies the native state, which is a fully susceptible population and without any control measures. R is the effectiive number and can include the impact of control measures.

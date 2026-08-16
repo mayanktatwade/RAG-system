@@ -1,0 +1,2 @@
+Title: Novel Virus Discovery and Genome Reconstruction from Field RNA Samples Reveals Highly Divergent Viruses in Dipteran Hosts
+Passage: We identified an incomplete flavivirus-related sequence in sample 7 . Flaviviruses have non-segmented single-stranded positive-sense RNA genomes of around 11 kb. The flavivirus genome contains a long ORF that is translated as a polyprotein. Structural proteins are encoded at the 5' end of the genome and non-structural proteins are encoded at the 3' end.

@@ -1,0 +1,2 @@
+Title: Genome-Wide Analysis of Codon Usage and Influencing Factors in Chikungunya Viruses
+Passage: The complete genome sequences of 141 CHIKV isolates were obtained from the National Center for Biotechnology GenBank database . The accession numbers and other detailed information of the selected CHIKVs' genomes, such as isolation date, isolation place, host and genome size were also retrieved .

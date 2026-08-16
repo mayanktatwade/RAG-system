@@ -1,0 +1,2 @@
+Title: The Failure of R (0)
+Passage: The curve labelled "Adding and subtracting 9" illustrates the value R 0,9 as given by . The curve labelled "Next generation" illustrates R 0,N , as given by . The curve labelled "Constant term of the characteristic polynomial" illustrates R 0,C , as given by . The curve labelled "Exponential" illustrates R 0,e , as given by .

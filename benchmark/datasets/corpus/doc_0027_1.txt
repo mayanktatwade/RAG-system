@@ -1,0 +1,2 @@
+Title: Comparison of the first three waves of avian influenza A(H7N9) virus circulation in the mainland of the People’s Republic of China
+Passage: the waves. Non-parametric tests, including the Wilcoxon and Kruskal Wallis tests were used to compare continuous variables such as age and time between illness onset and other dates of interest. Chi-square tests were used to compare frequencies of demographic and other categorical variables for the three waves. SPSS 17.0 was used for analyses.

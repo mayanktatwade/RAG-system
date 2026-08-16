@@ -1,0 +1,2 @@
+Title: Innate Immune Sensing and Response to Influenza
+Passage: Studies have shown that NLRP3 , NLRC2 , and NLRX1 are the NLRs responding to influenza virus . Whereas NLRP3 inflammasome induces the secretion of mature IL-1b/IL-18, NLRC2/NOD2, and NLRX1 signals the production of type I IFNs in response to influenza virus.

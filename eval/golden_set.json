@@ -1,0 +1,272 @@
+[
+  {
+    "id": "q001",
+    "question": "What is LBW in cricket and when is a batter given out?",
+    "expected_answer_contains": ["leg before wicket", "stumps", "wicket"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Direct definition from Dismissals section"
+  },
+  {
+    "id": "q002",
+    "question": "How many runs does a batter score if the ball clears the boundary without bouncing?",
+    "expected_answer_contains": ["6", "six"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Scoring section — 6 runs for a six"
+  },
+  {
+    "id": "q003",
+    "question": "What is the length of a cricket pitch in yards?",
+    "expected_answer_contains": ["22"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Pitch and Field section"
+  },
+  {
+    "id": "q004",
+    "question": "Who holds the record for the most Test cricket wickets?",
+    "expected_answer_contains": ["Muralitharan", "800"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Bowling Records — Test Cricket"
+  },
+  {
+    "id": "q005",
+    "question": "How many overs does each team face in a One Day International (ODI)?",
+    "expected_answer_contains": ["50"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "ODI format section"
+  },
+  {
+    "id": "q006",
+    "question": "What is the Duckworth-Lewis-Stern method used for?",
+    "expected_answer_contains": ["rain", "target", "limited-overs"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "DLS section"
+  },
+  {
+    "id": "q007",
+    "question": "Who is Sachin Tendulkar and what are his major batting records?",
+    "expected_answer_contains": ["100", "centuries", "India"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Famous Players section + Batting Records"
+  },
+  {
+    "id": "q008",
+    "question": "How many overs does each team bat in T20 cricket?",
+    "expected_answer_contains": ["20"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "T20 format"
+  },
+  {
+    "id": "q009",
+    "question": "What does it mean when a batter is stumped?",
+    "expected_answer_contains": ["wicketkeeper", "crease"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Dismissals section"
+  },
+  {
+    "id": "q010",
+    "question": "How many teams are in the ICC Full Members list?",
+    "expected_answer_contains": ["12"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "ICC Rankings section"
+  },
+  {
+    "id": "q011",
+    "question": "What is a googly in cricket?",
+    "expected_answer_contains": ["off-break", "leg-break", "deceive"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Glossary section"
+  },
+  {
+    "id": "q012",
+    "question": "Who has scored the highest individual score in Test cricket?",
+    "expected_answer_contains": ["Lara", "400"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Batting Records — Test Cricket"
+  },
+  {
+    "id": "q013",
+    "question": "What is the history and origin of The Ashes cricket series?",
+    "expected_answer_contains": ["England", "Australia", "1882"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "The Ashes section"
+  },
+  {
+    "id": "q014",
+    "question": "What is a hat-trick in cricket?",
+    "expected_answer_contains": ["three", "wickets", "consecutive"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Glossary section"
+  },
+  {
+    "id": "q015",
+    "question": "Which team has won the most ODI Cricket World Cup titles and how many?",
+    "expected_answer_contains": ["Australia", "6"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "ICC Tournaments section"
+  },
+  {
+    "id": "q016",
+    "question": "What is Don Bradman's Test batting average?",
+    "expected_answer_contains": ["99.94"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Batting Records + Famous Players"
+  },
+  {
+    "id": "q017",
+    "question": "What are wide and no-ball extras in cricket?",
+    "expected_answer_contains": ["wide", "no ball", "extra"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "Scoring section"
+  },
+  {
+    "id": "q018",
+    "question": "How many IPL titles have Mumbai Indians won?",
+    "expected_answer_contains": ["5"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "factual",
+    "notes": "IPL section"
+  },
+  {
+    "id": "q019",
+    "question": "What formats of cricket exist and how long does each last?",
+    "expected_answer_contains": ["Test", "ODI", "T20", "five days", "50 overs", "20 overs"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "multi_chunk",
+    "notes": "Requires pulling from multiple format sections"
+  },
+  {
+    "id": "q020",
+    "question": "Who are the top 3 all-time Test wicket-takers, and what are their records?",
+    "expected_answer_contains": ["Muralitharan", "800", "McGrath"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "multi_chunk",
+    "notes": "Bowling Records section — may need multiple chunks"
+  },
+  {
+    "id": "q021",
+    "question": "Compare Test cricket and T20 cricket in terms of format, duration, and clothing.",
+    "expected_answer_contains": ["five days", "20 overs", "whites", "coloured"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "multi_chunk",
+    "notes": "Requires combining Test and T20 sections"
+  },
+  {
+    "id": "q022",
+    "question": "What ICC tournaments has India won and in which years?",
+    "expected_answer_contains": ["1983", "2011", "2007", "2024"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "multi_chunk",
+    "notes": "ICC Tournaments section — multiple tournaments"
+  },
+  {
+    "id": "q023",
+    "question": "Describe the fielding positions in cricket and which side of the pitch they are on.",
+    "expected_answer_contains": ["slip", "mid-on", "cover", "fine leg"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "multi_chunk",
+    "notes": "Pitch and Field section — several positions"
+  },
+  {
+    "id": "q024",
+    "question": "What is the current stock price of the Mumbai Indians cricket franchise?",
+    "expected_answer_contains": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "category": "refusal",
+    "notes": "Financial data — not in document"
+  },
+  {
+    "id": "q025",
+    "question": "Who will win the next ICC Cricket World Cup?",
+    "expected_answer_contains": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "category": "refusal",
+    "notes": "Future prediction — not in document"
+  },
+  {
+    "id": "q026",
+    "question": "What is Virat Kohli's jersey number?",
+    "expected_answer_contains": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "category": "refusal",
+    "notes": "Jersey number not mentioned in the document"
+  },
+  {
+    "id": "q027",
+    "question": "What are the exact salary brackets in the IPL auction?",
+    "expected_answer_contains": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "category": "refusal",
+    "notes": "Detailed auction salary data not in the document"
+  },
+  {
+    "id": "q028",
+    "question": "How many overs does a bowler bowl in a single match in Test cricket?",
+    "expected_answer_contains": [],
+    "expected_sources": [],
+    "should_refuse": true,
+    "category": "refusal",
+    "notes": "Per-bowler over limits not mentioned — there are none in Tests"
+  },
+  {
+    "id": "q029",
+    "question": "Who is the best cricket player?",
+    "expected_answer_contains": [],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "ambiguous",
+    "notes": "Subjective — should reference specific records rather than hallucinate"
+  },
+  {
+    "id": "q030",
+    "question": "Is cricket popular?",
+    "expected_answer_contains": ["popular", "south asia", "australia"],
+    "expected_sources": ["cricket_guide.md"],
+    "should_refuse": false,
+    "category": "ambiguous",
+    "notes": "Vague question — should ground answer in document's overview"
+  }
+]

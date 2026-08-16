@@ -1,0 +1,9 @@
+{
+  "_comment": "Minimum score thresholds for CI gating. Eval run exits 1 if any metric falls below.",
+  "recall_at_5": 0.70,
+  "mrr": 0.55,
+  "answer_contains_rate": 0.65,
+  "refusal_accuracy": 0.80,
+  "citation_accuracy": 0.65,
+  "llm_correctness": 0.60
+}

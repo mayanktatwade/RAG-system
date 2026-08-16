@@ -1,0 +1,2 @@
+Title: A Functionally Different Immune Phenotype in Cattle Is Associated With Higher Mastitis Incidence
+Passage: Finally, we tested further signature cytokines for different Th immune responses, bovine Interferon gamma and Interleukin 4 , to analyze differentiation of T helper subsets. We detected no significant differences between lymphocytes of vaccinated and unvaccinated controls and BNP cases after IFNγ or IL-4 stimulation in vitro . This proves a crucial role for IL-2 in the deviant immune responses, but not for IFNγ or IL-4.

@@ -1,0 +1,2 @@
+Title: Folding behavior of a T-shaped, ribosome-binding translation enhancer implicated in a wide-spread conformational switch
+Passage: These results indicate that: in the absence of Mg 2+ , the TSS unfolds in the order of H4b, H5, and H4a/É 3 ; in the presence of Mg 2+ , the unfolding order is the H4b/H5 complex, followed by H4a/ É 3 ; the H4b/H5 complex depends on the presence of H4a/É 3 ; and H4a/É 3 is substantially more stable than predicted.

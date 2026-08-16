@@ -1,0 +1,2 @@
+Title: Development of an ELISA-array for simultaneous detection of five encephalitis viruses
+Passage: Antibody arrays for simultaneous multiple antigen quantification are considered the most accurate methods . Liew validated one multiplex ELISA for the detection of 9 antigens; Anderson used microarray ELISA for multiplex detection of antibodies to tumor antigens in breast cancer, and demonstrated that ELISA-based array assays had the broadest dynamic range and lowest sample volume requirements compared with the other assays.

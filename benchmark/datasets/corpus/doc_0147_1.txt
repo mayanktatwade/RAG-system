@@ -1,0 +1,2 @@
+Title: Evaluation of Mucosal and Systemic Immune Responses Elicited by GPI-0100- Adjuvanted Influenza Vaccine Delivered by Different Immunization Strategies
+Passage: The unpaired Student's t-test was used to determine if the differences in influenza-specific responses observed between groups of mice were significant. A p value of p < 0.05 was considered significant. Spearman correlation analysis was performed to assess the relationship observed between serum and mucosal influenza-specific IgG responses.

@@ -1,0 +1,144 @@
+================================================================================
+QUICK REFERENCE: Git Commands for Uploading to GitHub
+================================================================================
+
+STEP 1: Navigate to Project
+----------------------------
+cd "c:\Users\Mayank\Desktop\RAG system"
+
+
+STEP 2: Initialize Git (if not already done)
+---------------------------------------------
+git init
+
+
+STEP 3: Configure Git (First Time Only - UPDATE YOUR EMAIL!)
+-------------------------------------------------------------
+git config --global user.name "Mayank Tatwade"
+git config --global user.email "your.email@example.com"
+
+
+STEP 4: Create GitHub Repository
+---------------------------------
+1. Go to: https://github.com
+2. Click "+" → "New repository"
+3. Name: production-rag-system (or your choice)
+4. Description: Production-grade RAG system with hybrid retrieval and benchmarking
+5. Public or Private
+6. DO NOT check "Initialize with README"
+7. Click "Create repository"
+
+
+STEP 5: Add Files to Git
+-------------------------
+git add .
+git status
+
+
+STEP 6: Create Initial Commit
+------------------------------
+git commit -m "Initial commit: Production RAG system with hybrid retrieval, reranking, and benchmarking"
+
+
+STEP 7: Connect to GitHub (REPLACE WITH YOUR INFO!)
+----------------------------------------------------
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+Example:
+git remote add origin https://github.com/mayanktatwade/production-rag-system.git
+
+
+STEP 8: Push to GitHub
+----------------------
+git branch -M main
+git push -u origin main
+
+Note: When prompted for password, use Personal Access Token (not GitHub password)
+
+
+================================================================================
+COMPLETE SEQUENCE (Copy all at once, update USERNAME/REPO)
+================================================================================
+
+cd "c:\Users\Mayank\Desktop\RAG system"
+git init
+git add .
+git commit -m "Initial commit: Production RAG system with hybrid retrieval, reranking, and benchmarking"
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+
+
+================================================================================
+FUTURE UPDATES (After initial push)
+================================================================================
+
+# Check changes
+git status
+
+# Add all changes
+git add .
+
+# Commit with message
+git commit -m "Your descriptive message here"
+
+# Push to GitHub
+git push
+
+
+================================================================================
+GET PERSONAL ACCESS TOKEN (if needed for authentication)
+================================================================================
+
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token" → "Generate new token (classic)"
+3. Name: "RAG System"
+4. Check: "repo" (full control)
+5. Click "Generate token"
+6. COPY THE TOKEN IMMEDIATELY (save it somewhere safe!)
+7. Use this token as password when git asks
+
+
+================================================================================
+VERIFY UPLOAD
+================================================================================
+
+1. Go to: https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
+2. Check README.md displays correctly
+3. Verify .env is NOT uploaded (should be ignored)
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Error: "remote origin already exists"
+→ git remote remove origin
+→ git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+Error: "failed to push some refs"
+→ git pull origin main --rebase
+→ git push -u origin main
+
+Error: "support for password authentication was removed"
+→ Use Personal Access Token (see above)
+
+
+================================================================================
+RECOMMENDED: Add Topics/Tags on GitHub
+================================================================================
+
+After uploading, add these topics to your repository:
+- machine-learning
+- rag
+- retrieval-augmented-generation
+- nlp
+- llm
+- python
+- chromadb
+- sentence-transformers
+- streamlit
+- benchmarking
+
+
+================================================================================

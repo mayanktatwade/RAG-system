@@ -1,0 +1,2 @@
+Title: A method of processing nasopharyngeal swabs to enable multiple testing
+Passage: For categorical data we used the Chi-square test to compare distributions. To compare mean values between groups we used paired t-test and analysis of variance .

@@ -1,0 +1,2 @@
+Title: Development of an ELISA-array for simultaneous detection of five encephalitis viruses
+Passage: for printing than for coating ELISA plates. Coating of a single well in microtiter plate requires 100 μl of a 1 μg/ml antibody solution, which is equivalent to 100 ng of IgG. For the ELISA-array, only 30 nl of a 50 μg/ml antibody solution is required for each spot, which is equivalent to 1.5 ng of IgG. With the characteristics of ease of use, sensitivity, specificity, and accuracy, the ELISA-array assay would be widely accepted for clinical use.

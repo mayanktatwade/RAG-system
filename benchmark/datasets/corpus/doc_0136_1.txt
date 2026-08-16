@@ -1,0 +1,2 @@
+Title: Severe Acute Respiratory Syndrome Coronavirus Viroporin 3a Activates the NLRP3 Inflammasome
+Passage: In summary, we found that the ion channel activity of SARS-CoV 3a protein is essential for activation of the NLRP3 inflammasome. In addition, both K + efflux and mitochondrial ROS production are required for SARS-CoV 3a-mediated IL-1β secretion.

@@ -1,0 +1,2 @@
+Title: Pre-existing immunity against vaccine vectors – friend or foe?
+Passage: All these studies on the effect of pre-existing immunity discuss the impact on humoral responses. Sevil Domenech and colleagues reported that pre-exposing animals to the homologous Salmonella vector leads to a significant reduction in CD8 + responses; however, exposure of animals to a heterologous strain leads to significantly higher CD8 + responses .

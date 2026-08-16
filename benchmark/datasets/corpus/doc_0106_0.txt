@@ -1,0 +1,2 @@
+Title: Towards Identifying and Reducing the Bias of Disease Information Extracted from Search Engine Data
+Passage: and real cases? Can search engine data serve as a suitable tool for tracking HFMD trends in our pilot study area, Guangdong Province?

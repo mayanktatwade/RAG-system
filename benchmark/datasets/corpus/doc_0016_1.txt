@@ -1,0 +1,2 @@
+Title: Revision of clinical case definitions: influenza-like illness and severe acute respiratory infection
+Passage: viruses. For the detection of infections with influenza viruses in children younger than five years, it may be advisable to use a tailored case definition, e.g. one that uses a higher temperature cutoff for fever 28 or includes rhinorrhea or other additional respiratory symptoms 35 , to increase specificity.

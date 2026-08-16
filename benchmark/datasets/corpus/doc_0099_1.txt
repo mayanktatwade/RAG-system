@@ -1,0 +1,2 @@
+Title: Recombinant vector vaccine evolution
+Passage: The effect of any 'pre-host' evolution on the host immune response is potentially as important as the effect of within-host evolution. An important difference between the two realms is that pre-host evolution may be more easily mitigated than is within-host evolution. That is, controlling pre-host evolution may be a feasible way to limit within-host evolution and to limit the loss of immunity from vaccine evolution.

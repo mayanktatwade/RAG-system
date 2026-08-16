@@ -1,0 +1,2 @@
+Title: The Failure of R (0)
+Passage: that would be calculated assuming exponential lifetimes. They were able to derive limiting values of φ and used this to gauge the sensitivity of R 0 to dispersion in the underlying distributions.

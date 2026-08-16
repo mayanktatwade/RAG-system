@@ -1,0 +1,2 @@
+Title: Nearly Complete Genome Sequence of an Echovirus 30 Strain from a Cluster of Aseptic Meningitis Cases in California, September 2017
+Passage: average read coverage was 260-fold for the E-30 genome.

@@ -1,0 +1,2 @@
+Title: The Trojan Chicken Study, Minnesota
+Passage: Statistical analysis was performed with SAS version 8.0 . Chi-squared analysis and Fisher exact test were used to compare categorical variables with powder contamination. We used t tests to compare continuous variables. Logistic regression modeling was attempted, but the models did not converge. Odds ratios and confidence intervals were calculated by using EpiInfo .

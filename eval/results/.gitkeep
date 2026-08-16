@@ -1,0 +1,4 @@
+# This directory stores eval run outputs (gitignored except this file).
+# eval/results/report.html   — latest HTML report
+# eval/results/scores.csv    — score history across runs
+# eval/results/eval_*.json   — raw per-question results

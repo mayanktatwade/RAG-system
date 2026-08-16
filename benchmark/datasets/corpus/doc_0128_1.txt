@@ -1,0 +1,2 @@
+Title: Application of Molecular Diagnostic Techniques for Viral Testing
+Passage: These techniques use enzyme-mediated processes, in which the enzymes synthesize several copies of target nucleic acid. The amplification products are detected by two oligonucleotide primers that bind to complementary sequences. The final result is the production of millions of copies of the targeted sequence. There is possibility of contamination, so false positive results must be reduced through special laboratory design, practices and workflow.

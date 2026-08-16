@@ -1,0 +1,2 @@
+Title: Statistics-Based Predictions of Coronavirus Epidemic Spreading in Mainland China
+Passage: We shall analyze the daily data for the number of confirmed cases in mainland China, which origins from the National Health Commission of the People's Republic of China . A part of the official diagram is shown in Fig. 1 . For calculations, we have used the data for the period of time from January 16 to February 9, 2020. The numbers shown after February 9 were used for verification of predictions.

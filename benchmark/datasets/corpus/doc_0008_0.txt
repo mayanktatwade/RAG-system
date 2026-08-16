@@ -1,0 +1,2 @@
+Title: Hantaviruses in the Americas and Their Role as Emerging Pathogens
+Passage: Testing models of pathogenesis can be done more effectively when there is an animal model that mimics key aspects of the disease. There is no such model that closely mimics HFRS, but animal models exist for both the asymptomatic carriage of PUUV and SNV by their native carrier rodents, the bank vole Myodes glareolus and the deer mouse P. maniculatus; as well as a Syrian hamster model using ANDV or the related Maporal virus from Venezuela, for which an HCPS-mimetic disease is observed .

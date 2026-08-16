@@ -1,0 +1,2 @@
+Title: Development of an ELISA-array for simultaneous detection of five encephalitis viruses
+Passage: There are a variety of different methods available for identifying multiple antigens in one sample simultaneously, such as two-dimensional gel electrophoresis , protein chip, mass spectrometry, and suspension array technology . However, the application of these techniques on pathogen detection is still in an early phase, perhaps due to the complicated use and high cost.

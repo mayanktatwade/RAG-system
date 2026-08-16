@@ -1,0 +1,2 @@
+Title: The Failure of R (0)
+Passage: In this section, we identify some of the more popular methods used to calculate R 0 . We also describe the limitations that each method presents and demonstrate one of the core problems with R 0 . Specifically, we address a key problem with R 0 : how do biologists make sense of it from mathematical models? .)

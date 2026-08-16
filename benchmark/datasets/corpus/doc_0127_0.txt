@@ -1,0 +1,2 @@
+Title: Optimization Method for Forecasting Confirmed Cases of COVID-19 in China
+Passage: SSA is an optimization technique introduced by . It simulates the Salps' behavior in nature. This behavior is called salp chain. The mathematical model of SSA begins by splinting its population into a leader group and followers group. The leader is the front salp, whereas, the followers are the other salps. The search space is determined in n-dimensions with n variables. Equation works to update the salps' positions.

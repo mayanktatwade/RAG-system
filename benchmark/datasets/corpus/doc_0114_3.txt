@@ -1,0 +1,2 @@
+Title: Viral vector-based influenza vaccines
+Passage: candidate influenza vaccine in other animal models. Furthermore, clinical trials in humans have not been performed with PIV-5 yet, so safety and efficacy data is therefore not available. Finally, little is known about pre-existing immunity to the vector in humans. However, in dogs, a PIV-5 vector vaccine expressing the HA gene of influenza virus could still induce robust antibody responses in the presence of PIV-5-specific immunity. 180 It remains to be determined whether PIV-5 is safe and immunogenic when used in humans.

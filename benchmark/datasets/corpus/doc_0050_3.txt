@@ -1,0 +1,2 @@
+Title: γδ T Cells Provide Protective Function in Highly Pathogenic Avian H5N1 Influenza A Virus Infection
+Passage: treatment methods. In our study, the mice were infected with the HPAI H5N1 virus, which likely induces more severe lung injury than does the H1N1 virus. Moreover, our animal experiments were conducted in TCR-δ −/− mice, which completely lack γδ T cells; however, γδ T cells may not have been completely depleted by the anti-mouse TCR γδ mAbs used in the later study.

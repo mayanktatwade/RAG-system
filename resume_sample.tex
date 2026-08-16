@@ -1,0 +1,468 @@
+\documentclass{article}
+\usepackage{afterpage}
+\usepackage[a4paper,bottom = 6.4 mm,left = 14.11 mm,right = 014.11 mm,top =53.09mm]{geometry} % shorthead
+% \usepackage[a4paper,bottom = 6.4 mm,left = 14.11 mm,right = 014.11 mm,top =62.74mm]{geometry} % longhead
+\usepackage{tabularx}  % For flexible table widths
+\usepackage{array}     % For column formatting (e.g., >{\raggedright})
+\usepackage{booktabs}  % For better horizontal rules (if using \hline)
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{wrapfig}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{textcomp}
+\usepackage{color}
+\usepackage{comment}
+\usepackage[colorlinks=false]{hyperref}
+\usepackage{verbatim}
+\newcommand{\xfilll}[2][1ex]{
+\dimen0=#2\advance\dimen0 by #1
+\leaders\hrule height \dimen0 depth -#1\hfill}
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}
+\renewcommand\labelitemi{\raisebox{0.4ex}{\tiny$\bullet$}}
+\renewcommand{\labelitemii}{$\cdot$}
+\pagenumbering{gobble}
+\usepackage{xcolor}
+\definecolor{RoyalBlue}{RGB}{65, 105, 225}
+\definecolor{EmeraldGreen}{RGB}{80, 200, 120}
+\definecolor{Navy}{RGB}{0, 0, 128}       % Heading color (Navy)
+\definecolor{Teal}{RGB}{0, 128, 128}     % Project title accent (Teal)
+\definecolor{SlateGray}{RGB}{112, 128, 144}
+\definecolor{Navy}{RGB}{0, 0, 128}          % Main headings
+\definecolor{RoyalBlue}{RGB}{65, 105, 225}  % Project titles
+\definecolor{SteelBlue}{RGB}{70, 130, 180}  % Project categories
+\definecolor{LightSlateGray}{RGB}{119, 136, 153} % Metadata
+\definecolor{DarkCyan}{RGB}{0, 139, 139} 
+\definecolor{SlateGray}{RGB}{112,128,144}
+\definecolor{CrimsonRed}{RGB}{220,20,60}
+\definecolor{GoldenRod}{RGB}{218,165,32}
+\definecolor{DarkTeal}{RGB}{0,128,128}
+\definecolor{Charcoal}{RGB}{54,69,79}
+\definecolor{SkyBlue}{RGB}{135, 206, 235}
+\definecolor{MidnightBlue}{RGB}{25, 25, 112}
+\definecolor{Indigo}{RGB}{75, 0, 130}
+\definecolor{CyanBlue}{RGB}{0, 139, 139}
+\definecolor{DodgerBlue}{RGB}{30, 144, 255}
+\usepackage{xcolor}
+
+% Dark Blue Shades
+\definecolor{NavyBlue}{RGB}{0, 0, 128}
+\definecolor{MidnightBlue}{RGB}{25, 25, 112}
+\definecolor{PrussianBlue}{RGB}{0, 49, 83}
+\definecolor{OxfordBlue}{RGB}{0, 33, 71}
+\definecolor{YaleBlue}{RGB}{15, 77, 146}
+\definecolor{SpaceBlue}{RGB}{30, 35, 60}
+\definecolor{DarkSlateBlue}{RGB}{72, 61, 139}
+\definecolor{IndigoDye}{RGB}{0, 65, 106}
+\definecolor{DarkRoyalBlue}{RGB}{0, 35, 102}
+\definecolor{Indigo900}{HTML}{1A237E}
+\definecolor{IndigoA200}{HTML}{5C6BC0}
+
+
+
+
+\begin{document}
+
+% \vspace*{50mm}
+
+  
+% \vspace{-5pt}
+
+% \noindent Pursuing a \textbf{Minor} degree in \textbf{Entrepreneurship} at {Desai Sethi School of Entrepreneurship}, IIT Bombay
+
+\vspace{-10pt}
+\section*{\LARGE\color{blue}\hspace{1pt} Scholastic Achievements\xfilll[0pt]{0.5pt}}
+\vspace{-9pt}
+\begin{itemize}[itemsep = -0.75 mm, leftmargin=*]
+
+\item Awarded an \textbf{AP} grade (awarded to \textbf{$<$1\%} students) in a core courses along with \textbf{AA} grades in \textbf{7} courses \hfill \textit{(2026)}
+
+
+
+
+\vspace{-16pt}
+\section*{\LARGE\color{blue} Professional Experience\xfilll[0pt]{0.5pt}}
+\vspace{-8pt}
+
+{\large \textbf{Data \& AI Internship $|$\textit{ Smart Analytica}}}
+\hfill{\sl \small (May 2026 - July 2026)}\\
+\vspace{-10pt}
+
+\item Built an \textbf{agentic investigation assistant} for a stock-market fraud surveillance platform, autonomously \textbf{decomposing complex investigator queries} into parallel sub-tasks with dependency resolution for multi-step fraud analysis
+
+\item Wired \textbf{Databricks Genie API} into the agent's toolset as a \textbf{callable data-retrieval tool}, routing investigator queries across \textbf{30+ tables} of \textbf{daily-ingested} NSE data to surface results and visualizations across \textbf{5 fraud categories}
+
+
+\item Integrated a \textbf{RAG system} that grounds LLM responses in domain-specific knowledge (\textbf{15 alert types}, \textbf{50+ KPI thresholds}, \textbf{30+ glossary terms}), eliminating wrong table routing and hallucinations for reliable output
+
+\item Designed \textbf{pre-computed aggregate tables} with \textbf{PySpark}, cutting query-time joins for faster SQL retrieval
+
+% \item Built an \textbf{intelligent chart-rendering engine} with \textbf{6 guard rules} that auto-selects optimal visualizations for investigator-ready output
+
+\item Implemented \textbf{safety guardrails} with \textbf{blocked patterns} defending against \textbf{prompt injection} and \textbf{SQL exploits}
+
+\item Built \textbf{observability infrastructure} tracking data warehouse uptime, token usage, and \textbf{atomic-level audit logs}
+\vspace{4pt}
+
+{\large \textbf{Computer Vision Internship $|$ \textit{DefectScanner}}}
+\hfill{\sl \small (Dec 2025 - Mar 2026)}\\
+\vspace{-10pt}
+\item Trained and fine-tuned \textbf{YOLO-based} object detection models for real-time industrial \textbf{defect and hazard} detection
+
+
+\item Built optimized \textbf{multi-camera inference pipelines} with the help of \textbf{batch processing} enabling seamless integration
+
+
+
+\item Developed \textbf{industry-grade alert} and \textbf{monitoring systems} to enhance workplace safety, ensuring reliable surveillance
+
+\item Improved system robustness through continuous \textbf{model evaluation}, retraining, and validation on real-world footage
+
+\vspace{4pt}
+
+{\large \textbf{AI Engineering Internship $|$\textit{ NXT Designs}}}
+\hfill{\sl \small (May 2025 - Aug 2025)}\\
+\vspace{-10pt}
+
+\item Built end-to-end pipelines to extract unstructured data from \textbf{medical reports }and \textbf{handwritten prescriptions} 
+
+\item Utilized \textbf{AWS Textract} for \textbf{OCR}, enabling extraction of unstructured text data as well as positional information
+
+\item Implemented \textbf{custom filtering techniques} to isolate medically relevant information from \textbf{noisy }OCR outputs
+
+\item Trained an \textbf{SVM-based classifier} using \textbf{OpenAI embeddings} to accurately \textbf{categorize} prescription elements
+
+
+
+
+
+% {\large \textbf{AI Engineering Internship $|$\textit{ NXT Designs}}}
+% \hfill{\sl \small (May 2025 - Present)}\\
+% % \vspace{-12pt}
+% % \vspace{-12pt}
+% \vspace{-10pt}
+
+% % \textbf{\textit{Medical Report Data Extraction}}
+% {\normalsize\color{black}\textbf{Intelligent Medical Report Parser} $|$ \textit{Internship Project}}
+% % \vspace{-8pt}
+
+% % \item Designed and implemented a robust pipeline to extract structured information from unstructured medical test reports using AWS Textract
+% \item Built an end-to-end pipeline to extract structured data from medical reports using \textbf{AWS Textract}, incorporating \textbf{rule-based formatting} logic aligned with word positions which can take care of different report formats
+% % \item Engineered a rule-based logic system to reorganize raw OCR output into a meaningful format, preserving word positions to align with the visual structure of the report
+% \item Implemented \textbf{custom filtering} techniques to isolate medically relevant information from noisy OCR-extracted text
+
+% \item Designed a canonical dictionary with \textbf{synonym handling} to organize medical tests and their subparts, enabling accurate grouping of related investigations and \textbf{improving data consistency} for reliable storage and future reference
+
+
+% \item Integrated OpenAI Embeddings API with\textbf{ cosine similarity }to semantically map extracted terms to medical keyword
+
+% \item Deployed the system as a \textbf{Flask-based REST API }on \textbf{AWS EC2}, enabling both real-time and batch processing of medical reports with scalable performance, reliable uptime, and seamless integration into existing data workflows
+
+% % \item Built \textbf{semantic} matching logic using \textbf{OpenAI} \textbf{Embeddings API} to map noisy or variant test names to canonical medical terminology using cosine similarity
+% % % \item Introduced a hierarchical test-observation mapping system to accurately group sub-tests under parent investigations, handling synonyms and inconsistent formats
+% % \item Deployed the system as a scalable REST API on AWS EC2 with Flask, allowing for batch input and real-time processing of lab reports
+
+% % \vspace{-12pt}
+% \vspace{2pt}
+% {\normalsize\color{black}\textbf{Medical Prescription Data Extraction} $|$ \textit{Internship Project}}
+% % \vspace{-8pt}
+% \item Built a hybrid parser combining AWS Textract, rule-based logic, and \textbf{positional heuristics} to extract medicine names, dosages, frequencies, and instructions from \textbf{both handwritten and printed} medical prescription
+% \item Trained a classifier to distinguish handwritten from printed text, \textbf{improving parsing accuracy} and filtering noise
+% \item Enhanced OCR accuracy and grouping using\textbf{ OpenCV} preprocessing with \textbf{image denoising} and text clustering
+
+
+
+\vspace{-16pt}
+\section*{\LARGE\color{blue} Key Technical Projects\xfilll[0pt]{0.5pt}}
+% \vspace{-12pt}
+\vspace{-8pt}
+
+% {\large \textbf{Deepfake Audio Detection $|$ Deep Learning $|$ Self Project}}
+% \hfill{\sl \small (Apr 25)}
+% {\large \textbf{\color{blue}Deepfake Audio Detection} $|$ \color{blue}Deep Learning $|$ \color{blue}Self Project}
+% \hfill{\sl \small (Apr 25)}
+
+
+
+{\large \textbf{Optimizing Stock Trading Strategies with RL} \textit{$|$ Finsearch 2025}}% $|$ NLP $|$ Self Project}}
+\hfill{\sl \small (July 2025)}\\
+{\it Reinforcement Learning, Investment Strategy}
+% \\\vspace{-15pt}
+% \vspace{-12pt}
+%\begin{itemize}[itemsep = -0.75 mm, leftmargin=*]
+% \item Utilized Deep Reinforcement Learning to develop adaptive trading strategies aimed at maximizing returns in dynamic stock market environments
+\item Secured a \textbf{top 10 rank} among \textbf{200+ teams} with participants across all departments, academic years, and programs
+
+\item Applied\textbf{ Deep Reinforcement Learning} to develop adaptive trading strategies for maximizing stock market returns
+% \item Explored both \textbf{DQN} and \textbf{DDPG} algorithms to enable optimal action selection and dynamic portfolio management
+\item Designed and tuned \textbf{custom reward and penalty} functions to guide model towards profitable, \textbf{risk-aware} behaviors
+
+\item Achieved \textbf{8.8\% total return} and a \textbf{0.76 Sharpe ratio} using \textbf{DQN-based strategy}, outperforming \textbf{ARIMA}
+
+
+
+
+\vspace{4pt}
+
+% {\large \textbf{Reddit Sentiment Analyzer with BERT} \textit{$|$ Self Project}}% $|$ NLP $|$ Self Project}}
+% \hfill{\sl \small (June 2025)}\\
+% {\it Web Scraping, NLP, Sentiment analysis}
+% % \\\vspace{-15pt}
+% % \vspace{-12pt}
+% %\begin{itemize}[itemsep = -0.75 mm, leftmargin=*]
+% \item Developed a sentiment analysis tool using \textbf{BERT} to evaluate public opinion from \textbf{Reddit }posts and comments on specific topics,  capable of classifying sentiments as \textbf{positive, negative, or neutral} with fast and efficient processing
+% \item Automated Reddit data fetching using \textbf{PRAW}, processing 500+ posts/comments with time/engagement filters
+% % \item  Implemented weighted sentiment scoring  with filters to ensure high-quality analysis
+% \item Applied \textbf{weighted sentiment scoring} ({70\%} posts, {30\%} comments)  to ensure \textbf{reliable and meaningful insights}
+{\large \textbf{Financial LLM Assistant with Fine-Tuning \& RAG} \textit{$|$ SOC 2025}}% $|$ NLP $|$ Self Project}}
+\hfill{\sl \small (June 2025)}\\
+{\it Large Language Models, NLP, Financial Analysis}
+% \\\vspace{-15pt}
+% \vspace{-12pt}
+%\begin{itemize}[itemsep = -0.75 mm, leftmargin=*]
+\item Fine-tuned a \textbf{large language model (Gemma-2B)} on 10K+ \textbf{financial Q\&A samples} using \textbf{PEFT LoRA}, enabling accurate domain-specific financial reasoning across earnings, balance sheets, and investment-related queries
+
+
+\item Implemented a \textbf{RAG-based} chatbot system over financial reports using \textbf{FAISS} and \textbf{SentenceTransformers}
+
+
+\item Developed modular pipelines for \textbf{financial summarization} and \textbf{portfolio analysis} using real-time stock data
+
+
+
+
+% {\sl {Web and Coding Club(WnCC), IIT Bombay}}
+
+
+
+
+ \vspace{4pt}
+
+{\large \textbf{\color{black}Deepfake Audio Detection} $|$ \color{black}\textit{Self Project}}
+\hfill{\sl \small (Apr 2025)}\\
+{\it  Deeplearning, Tensorflow }
+% \vspace{-12pt}
+\item Designed and compared multiple models like \textbf{CNN}, \textbf{DeepSonar} and \textbf{QSVM} for real vs fake speech classification
+\item Achieved \textbf{99.28\% accuracy} in audio deepfake detection using a hybrid \textbf{CNN+LSTM} model on \textbf{MFCC} features
+\item Automated MFCC extraction from\textbf{ 10K+} audio samples, optimizing data pipelines for training efficiency
+
+
+
+% \vspace{6pt}
+\afterpage{\globaldefs=1 \newgeometry{ bottom=6.4mm, left=14.11mm, right=14.11mm, top=12mm}}
+\newpage
+
+
+
+
+ % \item Implemented \textbf{Arduino-based} sensors for real-time \textbf{data collection} and precise calibration for improved accuracy
+
+
+% \noindent{\large\textbf{Wipro Balance Sheet Analysis $|$ SOM101 Course project $|$ Prof. M. Pareek}}
+% \hfill{\sl \small (Jan 24 - Apr 24)}\\
+% \vspace{-12pt}
+% % \begin{itemize}[itemsep = -0.75 mm, leftmargin=*]
+% \item Conducted a detailed \textbf{analysis} of the balance sheet, examining changes in its key metrics between FY22 and FY23
+% \item Assessed the company's \textbf{financial state}, identifying\textbf{ trends} in liquidity, debt and investments during two fiscal years
+% \item Performed a comprehensive \textbf{SWOT} analysis to assess Wipro’s internal and external business environment.
+
+% \item Provided insights on financial changes affecting long-term growth and recommended strategies for improvement
+% % \item Enhanced development proficiency through creation of comprehensive \textbf{Order History} functionality
+%     % \end{itemize}
+
+
+% \vspace{2pt}
+% {\large \textbf{Gesture Based Volume Control $|$ Computer Vision $|$ Self Project}}
+% \hfill{\sl \small (Dec 24)}\\
+% \vspace{-12pt}
+% % {\sl {Web and Coding Club(WnCC), IIT Bombay}}
+
+
+
+% \item Built a hand\textbf{ gesture-based system }to control audio volume with the help of \textbf{pycaw}, opencv and mediapipe 
+% \item Mapped the distance between finger tips to system volume, delivering \textbf{intuitive }and\textbf{ precise }volume control
+% \item Built a Display for \textbf{real-time feedback}, including a dynamic volume bar and percentage indicator, enhancing usability 
+
+% % \vspace{-6pt}
+
+
+
+% \vspace{-6pt}
+% \afterpage{\globaldefs=1 \newgeometry{ bottom=6.4mm, left=14.11mm, right=14.11mm, top=12mm}}
+
+% \vspace{2 pt}
+\vspace{-16pt}
+\section*{\LARGE\color{blue} Other Projects\xfilll[0pt]{0.5pt}}
+\vspace{-12pt}
+
+\vspace{4pt}
+{\large \textbf{AI Virtual Mouse} $|$ \textit{Self Project}}
+\hfill{\sl \small (Dec 2024)}\\
+{\it  Computer Vision, Automation }
+% \vspace{-12pt}
+%\begin{itemize}[itemsep = -0.75 mm, leftmargin=*]
+ \item Developed an \textbf{AI-powered} virtual mouse to control screen functions using different \textbf{hand gesture} commands
+ \item Enabled real-time \textbf{video capture} and \textbf{analysis} for seamless gesture-based movement, clicking, and scrolling
+
+ \item Utilized \textbf{opencv} for video processing, \textbf{mediapipe} for hand detection, and \textbf{pyautogui} to execute mouse actions
+\vspace{4pt}
+{\large \textbf{Sales Data Analysis} $|$ \textit{Self Project $|$ Power BI} }
+\hfill{\sl \small (Mar 2025)}\\
+\vspace{-12pt}
+% {\sl {Web and Coding Club(WnCC), IIT Bombay}}
+
+
+
+\item Built an \textbf{interactive Power BI dashboard} to analyze revenue, customer insights, and product performance 
+\item Processed and visualized sales data using \textbf{Power Query}, \textbf{DAX}, and \textbf{SQL}, enabling dynamic trend analysis
+
+\item Implemented \textbf{responsive slicers} and\textbf{ bar charts} for dynamic filtering by market, product type, and time period
+
+\vspace{4pt}
+{\large \textbf{Top Jobs and Skills Analysis}$|$ \textit{Self Project $|$ SQL, Data Analysis} }
+\hfill{\sl \small (Dec 2024)}\\
+\vspace{-12pt}
+\item Executed \textbf{SQL queries} to \textbf{analyze }job market trends, identifying top-paying jobs and in-demand skills from dataset
+\item Implemented complex \textbf{joins} with multi-table dataset, utilized \textbf{CTEs} and \textbf{subqueries}, and applied aggregation and filtering techniques, such as\textbf{ group by}, \textbf{order by}, \textbf{having}, to extract precise and comprehensive insights
+% {\sl {Web and Coding Club(WnCC), IIT Bombay}}
+
+
+
+\vspace{-10pt}
+\section*{\LARGE\color{blue} Technical Skills\xfilll[0pt]{0.5pt}}
+\vspace{-12pt}
+% \begin{itemize}
+
+    \item \textbf{Languages \hspace{6.2mm}:}\hspace{4mm}Python $|$ C/C\texttt{++} $|$ SQL $|$ Matlab
+    
+    \item \textbf{Softwares  \hspace{7.8mm}:}\hspace{4mm}Fusion360 $|$ Canva $|$ Excel $|$ Jupyter Notebook $|$ Power BI $|$ PyCharm $|$ Rustdesk
+
+\item \textbf{Libraries \hspace{9.7mm}:}
+\hspace*{2mm}
+\begin{tabularx}{\textwidth}{@{}X@{}}
+Numpy $|$ Pandas $|$ Matplotlib $|$ Scikit-learn $|$ OpenCV $|$ MediaPipe $|$ TensorFlow $|$ PyTorch $|$ Flask \\
+Hugging Face Transformers $|$ PEFT (LoRA) $|$ FAISS $|$ Pinecone $|$ LangChain $|$ YOLO (Ultralytics)
+\end{tabularx}
+
+
+
+    % \item \textbf{Languages \hspace{16.1mm}:}\hspace{4mm}Python, C/C\texttt{++}, SQL
+    
+    % \item \textbf{Softwares  \hspace{20.3mm}:}\hspace{4mm}Fusion360, Canva, Excel, Jupyter Notebook, Tracker, Correlate
+    % \item \textbf{Libraries \hspace{20.1mm}:}\hspace{4mm} Numpy, Pandas, Matplotlib, Sci-kit Learn, Seaborn
+    % \item \textbf{Other \hspace{26.1mm}:}\hspace{4mm}Python, C/C\texttt{++}, SQL
+    
+% \end{itemize}
+% \item \textbf{Programming Languages:}  Python, C/C++, SQL
+% \item \textbf{Mechanical Software: }  Fusion360, Tracker, Correlate
+% \item \textbf{Libraries: }  Numpy, Pandas, Matplotlib, Sci-kit Learn
+% \item \textbf{Other: }  Canva, Excel, Jupyter Notebook
+
+% \vspace{-16pt}
+% \section*{\LARGE\color{blue} Position of Responsibility\xfilll[0pt]{0.5pt}}
+% \vspace{-12pt}
+% {\large\textbf{Events Co-Ordinator $|$ Abhyuday, IITB $|$ }}{{Asia's Largest Student-Run Social Body}} 
+% \hfill{\sl \small (May 24- present)}\\
+% \vspace{-12pt}
+% \item Spearheaded the coordination of \textbf{15+} social initiatives and events focused on raising awareness and promoting sustainable practices, positively impacting over \textbf{2,000+} community members and fostering a culture of sustainability
+% \item Handling \textbf{Databasing }responsibilities of Social Bodies around the \textbf{World} and Coordinating with them
+% \item Organised various Speaker sessions, Cleaning drives, Career Counselling for students, Health awareness campaigns  
+
+
+\vspace{-16pt}
+\section*{\LARGE\color{blue} Certifications\xfilll[0pt]{0.5pt}}
+\vspace{-12pt}
+
+{\large\textbf{AI Agents Course} $|$ \textit{Hugging Face}}
+\hfill{\sl \small (July 2026 - Aug 2026)}\\
+\vspace{-12pt}
+\item Learned to design \textbf{autonomous LLM agents} with \textbf{tool-calling}, multi-source retrieval, and intelligent query routing, exploring \textbf{agent frameworks}, memory, and orchestration patterns for solving complex, real-world, multi-step tasks
+\item Built a \textbf{research agent} combining \textbf{Wikipedia/web search} with dense rag, scoring \textbf{30\%} on the \textbf{GAIA benchmark}
+
+\vspace{4pt}
+{\large\textbf{Introduction to LLMs} $|$ \textit{Summer of Code '25} $|$ \textit{WnCC, IITB}} 
+\hfill{\sl \small (May 2025 - July 2025)}\\
+\vspace{-12pt}
+\item Explored \textbf{LLM and transformer architecture}, including \textbf{self-attention, positional encoding}, and encoder/decoder design, benchmarking against \textbf{RNNs, LSTMs, and BERT} for text classification and sentiment analysis
+\item Applied \textbf{parameter-efficient fine-tuning} techniques like \textbf{LoRA}, and studied architectural advances such as \textbf{RoPE}
+
+\vspace{4pt}
+{\large\textbf{Machine Learning} $|$ \textit{DeepLearning.AI} $|$ \textit{Coursera}}
+\hfill{\sl \small (Nov 2024 - Dec 2024)}\\
+\vspace{-12pt}
+\item Gained hands on experience with \textbf{supervised learning} -- \textbf{linear/logistic regression}, \textbf{neural networks} with \textbf{TensorFlow}, \textbf{decision trees}, and ensemble methods like \textbf{XGBoost} for classification and prediction tasks
+\item Applied techniques like clustering, anomaly detection, reinforcement learning and recommender systems on sample data
+
+% {\large\textbf{Python for Data Science $|$ Learners' Space $|$ Analytics Club, IITB}} 
+% \hfill{\sl \small (July 24)}\\
+% \vspace{-12pt}
+% \item Gained proficiency in\textbf{ Python}, including essential \textbf{libraries} for data manipulation and visualization
+% \item Developed understanding of \textbf{probability} concepts essential for data science, including statistical analysis and modeling
+% \item Learned key concepts of \textbf{Supervised} and \textbf{Unsupervised learning}, including regression, classification, and clustering
+% \vspace{2pt}
+
+
+
+
+
+% \textbf{Academic Courses :} Computer Programming and Utilization, Linear Algebra and Differential Equations, Calculus
+
+\vspace{-16pt}
+\section*{\LARGE\color{blue} Key Courses Undertaken\xfilll[0pt]{0.5pt}}
+\vspace{-12pt}
+
+% Simplified thick horizontal line definition
+\newcommand{\thickhline}{%
+  \noalign{\vskip\arrayrulewidth}%
+  \hline
+  \noalign{\vskip\arrayrulewidth}%
+}
+
+\noindent
+\begin{tabularx}{\textwidth}{|>{\bfseries\raggedright\arraybackslash}m{2.5cm}|>{\raggedright\arraybackslash}X|}
+    \thickhline
+    \textbf{CS and DS} & 
+    Computer Programming and Utilization, Applied Data Science and Machine Learning \\ \thickhline
+    
+    \textbf{Mathematics} & 
+    Linear Algebra and Differential Equations,	Calculus \\ \thickhline
+    \textbf{Mechanical} & 
+    Thermodynamics, Engineering Mechanics, Solid Mechanics and Strength of Materials,
+Structural Materials, Makerspace, Fluid Mechanics, Biomechanics \\ \thickhline
+    \textbf{Other Courses} & 
+    Introduction to Management, Introduction to Economics, Design Thinking for Innovation, Introduction to classical Physics, 	Tech-Opportunities Identification \\
+    \thickhline
+\end{tabularx}
+
+
+\vspace{-16pt}
+
+\section*{\LARGE\color{blue}Extracurricular Activities \xfilll[0pt]{0.5pt}}
+\vspace{-12pt}
+% \begin{itemize} [itemsep = -0.75 mm, leftmargin=*]
+\textbf{Competition $|$ EnBuzz : }
+\item Participated in a business idea pitching competition, presenting \textbf{VRIFY}, a VR-based solution that delivers immersive live and recorded experiences of events, developed as part of a 3-member team
+\item Volunteered to teach class 9th Maths to underprivileged students through Education Outreach - NSS 
+
+% \item \textbf{Presentation : }Presented multiple academic and non-academic projects to an audience of approximately 100 people
+% \textbf{Group Captain : }
+% \item Led as Captain of one out of four houses, managing a team of \textbf{200+} students in various competitions during Grade 8, and also served as Class Monitor for four consecutive years from Grade 4 to Grade 7
+
+\textbf{}
+
+
+% \item \textbf{Hobbies : }Casual Cricket and Badminton player, Cricket Enthusiast, Strategic E-games 
+
+
+\end{itemize}
+
+
+    % \caption{Your Table Caption Here}
+    % \label{table:your_label}
+
+
+
+
+\end{document}
